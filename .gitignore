@@ -1,0 +1,49 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Local configuration / secrets
+.env.local
+.env.*.local
+*.json.bak
+*_raw_data.json
+*_bai_bao_da_loc.xlsx
+*_bai_bao_da_loc.csv
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Sample DB files if you want to keep them local, but we can commit them as they are small samples
+# scimago_sample.csv
+# core_sample.csv

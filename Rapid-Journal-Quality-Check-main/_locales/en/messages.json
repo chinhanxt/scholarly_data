@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Rapid Journal Quality Check",
+    "description": "Extension name."
+  },
+  "extDesc": {
+    "message": "Displays rankings and h-index for academic journals next to Google Scholar search results.",
+    "description": "Extension description."
+  }
+}
