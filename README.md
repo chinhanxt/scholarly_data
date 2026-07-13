@@ -9,7 +9,7 @@
 
 ## 📸 Giao diện ứng dụng (Screenshot)
 
-![Giao diện chính](images/gui_screenshot.png)
+![Giao diện chính](images/image.png)
 
 ## 🚀 Hướng dẫn chạy ứng dụng
 
