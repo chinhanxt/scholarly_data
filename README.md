@@ -7,11 +7,9 @@
 
 Ứng dụng Desktop giúp cào thông tin tác giả và danh sách bài báo khoa học từ Google Scholar, tự động đối chiếu phân hạng tạp chí quốc tế (**SJR Q1-Q4**) và hội nghị (**CORE A*-C**, **CCF A-C**, **ABDC**).
 
-## 📸 Giao diện ứng dụng (Screenshots)
+## 📸 Giao diện ứng dụng (Screenshot)
 
 ![Giao diện chính](images/gui_screenshot.png)
-
-![Giao diện Cấu hình hệ thống](images/gui_settings.png)
 
 ## 🚀 Hướng dẫn chạy ứng dụng
 
